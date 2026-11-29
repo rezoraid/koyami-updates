@@ -1,7 +1,7 @@
 {
-  "versionCode": 120,
-  "versionName": "1.120",
-  "url": "https://github.com/rezoraid/koyami-updates/releases/download/v1.120/koyami.apk",
-  "notes": "fix leaderboard ",
+  "versionCode": 122,
+  "versionName": "1.122",
+  "url": "https://github.com/rezoraid/koyami-updates/releases/download/v1.122/koyami.apk",
+  "notes": "FIX REPORT COMMENT",
   "force": true
 }
