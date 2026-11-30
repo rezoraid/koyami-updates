@@ -1,7 +1,7 @@
 {
-  "versionCode": 125,
-  "versionName": "1.125",
-  "url": "https://github.com/rezoraid/koyami-updates/releases/download/v1.125/koyami.apk",
-  "notes": "optimal aplikasi",
+  "versionCode": 102,
+  "versionName": "1.102",
+  "url": "https://github.com/rezoraid/koyami-updates/releases/download/v1.102/koyami.apk",
+  "notes": "FIX FILTER, SCROLING TERASA RINGAN, PENGOPTIMALAN APLIKASI",
   "force": true
 }
