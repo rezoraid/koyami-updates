@@ -1,7 +1,7 @@
 {
-  "versionCode": 102,
-  "versionName": "1.102",
-  "url": "https://github.com/rezoraid/koyami-updates/releases/download/v1.102/koyami.apk",
-  "notes": "FIX FILTER, SCROLING TERASA RINGAN, PENGOPTIMALAN APLIKASI",
+  "versionCode": 103,
+  "versionName": "1.2.2",
+  "url": "https://github.com/rezoraid/koyami-updates/releases/download/v1.2.2/koyami.apk",
+  "notes": "Update Koyami  Baru • Public Chat sekarang bisa kirim stiker • Tampilan profil diperbarui: lebih rapi, ada statistik peringkat, streak, XP, dan komentar • Pil level baru: kapsul seragam dengan bingkai berwarna sesuai peran, dan makin tinggi peran makin hidup efeknya  Perbaikan tampilan • Daftar chapter lebih besar dan lebih enak dibaca • Genre di halaman detail ukurannya seragam • Ikon orang di tipe komik dihapus • Panel stiker lebih lega: 5 stiker per baris, tanpa kotak • Ikon stiker digambar ulang • Tombol kirim lebih jelas terlihat • Tombol X dibuat polos tanpa lingkaran • Teks level di Public Chat dan komentar lebih besar dan terbaca",
   "force": true
 }
