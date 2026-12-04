@@ -1,7 +1,7 @@
 {
-  "versionCode": 104,
-  "versionName": "1.2.5",
-  "url": "https://github.com/rezoraid/koyami-updates/releases/download/v1.2.5/koyami.apk",
-  "notes": "Koyami - Catatan Update  Baru - Pencarian kini punya judul \"Hasil Pencarian\" lengkap dengan jumlah hasil, jadi tampilannya tidak mepet ke kotak cari - Sistem level disesuaikan: makin tinggi level, makin menantang naiknya  Perbaikan tampilan - Label \"Folder\" dan \"Komik\" di Library kini rapi, tidak kapital semua - Halaman Tentang Koyami: foto developer tampil dengan benar dan ikon TikTok diganti logo asli",
-  "force": true
+  "versionCode": 105,
+  "versionName": "1.2.6",
+  "url": "https://github.com/rezoraid/koyami-updates/releases/download/v1.2.6/koyami.apk",
+  "notes": "fix download komik yg hilang setelah update",
+  "force": false
 }
