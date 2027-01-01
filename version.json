@@ -1,7 +1,7 @@
 {
-  "versionCode": 106,
-  "versionName": "1.3.0",
-  "url": "https://github.com/rezoraid/koyami-updates/releases/download/v1.3.0/koyami.apk",
-  "notes": "Koyami – Update  Baru  • Coins: mata uang baru dengan saldo yang tampil di Shop • Shop: tukar Coins dengan Premium, bingkai avatar, tema profil, dan efek kartu profil • Give Coins di Public Chat (khusus Premium): bagi rata atau siapa cepat dapat lebih banyak • Daftar teman dan chat pribadi • Bingkai avatar animasi (Sakura, Kitsune, Momiji, dan bingkai cincin) • Efek kartu profil, dengan pratinjau sebelum membeli  Peningkatan  • Banner beranda lebih rapi dan minimalis  Perbaikan  • Memperbaiki popup pratinjau profil pengguna",
+  "versionCode": 1001,
+  "versionName": "2.0.0",
+  "url": "https://github.com/rezoraid/koyami-updates/releases/download/v2.0.0/Koyami-2.0.0.apk",
+  "notes": "Koyami resmi rilis\nSematkan chapter favoritmu\nChapter novel dan mode terang\nReaksi emoji dan tag di Chat Global\nBlokir, lapor, dan akun privat\nTampilan profil baru dengan tab Komentar\nBingkai avatar bergerak untuk Premium\nMisi harian, event, dan bagi-bagi Coins\nInfo sisa kuota unduhan\nNotifikasi lebih rapi\nPerbaikan bug dan tampilan",
   "force": true
 }
